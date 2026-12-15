@@ -1,0 +1,41 @@
+{
+  "title": "Pageable",
+  "x-stoplight": {
+    "id": "ao83as5pby9qp"
+  },
+  "type": "object",
+  "required": [
+    "pageSize",
+    "pageNo"
+  ],
+  "properties": {
+    "pageSize": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "h78uddv0c0p7l"
+      },
+      "description": "Maximum items of each page"
+    },
+    "pageNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "76gak3ev8iy35"
+      },
+      "description": "Current Page"
+    },
+    "totalItems": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "qdm015w6k5ali"
+      },
+      "description": "Total items (for response)"
+    },
+    "totalPages": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "vnzm68au58ysc"
+      },
+      "description": "Total page (for response)"
+    }
+  }
+}

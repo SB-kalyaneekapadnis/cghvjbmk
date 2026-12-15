@@ -1,0 +1,19 @@
+{
+  "title": "InOneGo",
+  "x-stoplight": {
+    "id": "67fu0fb6kun3j"
+  },
+  "type": "object",
+  "properties": {
+    "inOneGoInd": {
+      "x-stoplight": {
+        "id": "27h0s0nvw8rue"
+      },
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "description": "In-one-go indicator:<br/>\n\nY - submission in-one-go <br/>\nN - submission not in-one-go"
+    }
+  }
+}

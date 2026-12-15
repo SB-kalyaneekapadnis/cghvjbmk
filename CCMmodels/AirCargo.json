@@ -1,0 +1,44 @@
+{
+  "title": "AirCargo",
+  "x-stoplight": {
+    "id": "c6y4z4anb41xk"
+  },
+  "type": "object",
+  "properties": {
+    "flightNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "i7vrh2lu3xu35"
+      },
+      "description": "Flight Number",
+      "maxLength": 70
+    },
+    "flightDate": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ev5bbadm43pjj"
+      },
+      "description": "Estimated Flight Departure/Arrival Date",
+      "format": "date",
+      "minLength": 10,
+      "maxLength": 10,
+      "example": "2024-08-25"
+    },
+    "awb": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "737d9y9wwcbco"
+      },
+      "description": "Air Waybill Number",
+      "maxLength": 70
+    },
+    "hwb": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "hx01dqdfyrnoy"
+      },
+      "description": "House Waybill Number",
+      "maxLength": 70
+    }
+  }
+}

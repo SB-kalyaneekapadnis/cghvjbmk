@@ -1,0 +1,52 @@
+{
+  "title": "SeaCargo",
+  "x-stoplight": {
+    "id": "imayhxbox357g"
+  },
+  "type": "object",
+  "properties": {
+    "vesselNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "aex0mvs74wgyg"
+      },
+      "description": "Vessel Identification",
+      "maxLength": 70
+    },
+    "shipmentDate": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "2zthebu8yogr6"
+      },
+      "description": "Estimated Vessel Departure/Arrival Date",
+      "format": "date",
+      "minLength": 10,
+      "maxLength": 10,
+      "example": "2024-08-25"
+    },
+    "voyageNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "srfk22r2svukg"
+      },
+      "description": "Voyage Number",
+      "maxLength": 70
+    },
+    "mbl": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "w2mhguj19caaa"
+      },
+      "description": "Master Bill of Lading Number",
+      "maxLength": 70
+    },
+    "hbl": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "yg89jpkvnpm4p"
+      },
+      "description": "House Bill of Lading Number",
+      "maxLength": 70
+    }
+  }
+}

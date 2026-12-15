@@ -1,0 +1,54 @@
+{
+  "title": "AtcsRegInfo",
+  "x-stoplight": {
+    "id": "pkujqnmdf9yr9"
+  },
+  "type": "object",
+  "required": [
+    "refNo",
+    "actionType"
+  ],
+  "properties": {
+    "refNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "mae8h55vdzwdz"
+      },
+      "description": "ATCS scheme reference number ",
+      "maxLength": 10
+    },
+    "ctoCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "wqoxrrcr2w1po"
+      },
+      "description": "CTO code",
+      "maxLength": 3
+    },
+    "actionType": {
+      "x-stoplight": {
+        "id": "x4sw92atp81zg"
+      },
+      "description": "Action Type:<br/>\nI - Insert<br/>\nU - Update<br/>\nD - Delete",
+      "enum": [
+        "I",
+        "U",
+        "D"
+      ]
+    },
+    "vrnList": {
+      "x-stoplight": {
+        "id": "s9t9i0vwzud37"
+      },
+      "description": "List of registered vehicle registration numbers under ATCS scheme",
+      "type": "array",
+      "items": {
+        "x-stoplight": {
+          "id": "yt9t6covncxp9"
+        },
+        "type": "string",
+        "example": "VM1010"
+      }
+    }
+  }
+}

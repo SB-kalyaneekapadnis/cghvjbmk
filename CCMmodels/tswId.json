@@ -1,0 +1,22 @@
+{
+  "title": "tswId",
+  "x-stoplight": {
+    "id": "drwl5cbc15jt1"
+  },
+  "type": "object",
+  "required": [
+    "tswId"
+  ],
+  "properties": {
+    "tswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "7l17cauj0pu3x"
+      },
+      "minLength": 10,
+      "maxLength": 10,
+      "example": "P492812390",
+      "description": "TSW ID"
+    }
+  }
+}

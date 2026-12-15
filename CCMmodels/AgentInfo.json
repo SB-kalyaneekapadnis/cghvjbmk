@@ -1,0 +1,75 @@
+{
+  "title": "AgentInfo",
+  "x-stoplight": {
+    "id": "871d5fnl4r99q"
+  },
+  "type": "object",
+  "required": [
+    "companyTswId"
+  ],
+  "properties": {
+    "companyTswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ffi5zlqw5cpxl"
+      },
+      "maxLength": 11,
+      "description": "Comapny Tsw ID",
+      "minLength": 10
+    },
+    "chiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "dfpuyqucrn3r3"
+      },
+      "maxLength": 70,
+      "description": "Chinese name of the agent"
+    },
+    "engName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "kp7edltlnblgo"
+      },
+      "maxLength": 120,
+      "description": "English name of the agent"
+    },
+    "brn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "jotp0mvbj84ek"
+      },
+      "maxLength": 35,
+      "description": "Business Registration Number "
+    },
+    "chiAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "52xzy6ji2fr4b"
+      },
+      "description": "Chinese Address"
+    },
+    "engAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "l4anvtx36g3h9"
+      },
+      "description": "English Address"
+    },
+    "contactNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "z8h1zcl0g0qb9"
+      },
+      "maxLength": 50,
+      "description": "Contact No."
+    },
+    "faxNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "z82k40hku2jsn"
+      },
+      "maxLength": 50,
+      "description": "Fax No."
+    }
+  }
+}

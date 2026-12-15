@@ -1,0 +1,138 @@
+{
+  "title": "TraderInfo",
+  "x-stoplight": {
+    "id": "uqidyc7lkcknx"
+  },
+  "type": "object",
+  "required": [
+    "name",
+    "nameLangInd"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "chkes0ryst83w"
+      },
+      "description": "Trader name",
+      "maxLength": 70,
+      "example": "Chan Tai Man"
+    },
+    "nameLangInd": {
+      "x-stoplight": {
+        "id": "eu2pb528ve3rj"
+      },
+      "enum": [
+        "E",
+        "T",
+        "S"
+      ],
+      "description": "Name language indicator:<br/>\nE - English<br/>\nT - Traditional Chinese <br/>\nS - Simplified Chinese"
+    },
+    "brn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "xhn034kzfxzc4"
+      },
+      "description": "Business Registration Number ",
+      "maxLength": 35
+    },
+    "hkId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "xps9xkkzw49c5"
+      },
+      "description": "HKID ",
+      "maxLength": 35
+    },
+    "passportNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ixrgiujhwyh0i"
+      },
+      "description": "Passport Number",
+      "maxLength": 35
+    },
+    "contactName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "oq5ibvqhhqv27"
+      },
+      "description": "Name of the contact person",
+      "maxLength": 70,
+      "example": "Chan Tai Man"
+    },
+    "contactChiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "kbm28pplmt2rk"
+      },
+      "description": "Traditional Chinese name of the contact person",
+      "maxLength": 70
+    },
+    "contactNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "wm59cbafctqhu"
+      },
+      "description": "Contact Number",
+      "maxLength": 256
+    },
+    "faxNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "g1cblf8tu7fel"
+      },
+      "description": "Fax number",
+      "maxLength": 256
+    },
+    "address": {
+      "$ref": "./AciAddress.json",
+      "x-stoplight": {
+        "id": "f2rltwk1bdtak"
+      },
+      "description": "Address"
+    },
+    "addrLangInd": {
+      "x-stoplight": {
+        "id": "7303vops2j52m"
+      },
+      "enum": [
+        "E",
+        "T",
+        "S"
+      ],
+      "description": "Address language indicator:<br/>\nE - English<br/>\nT - Traditional Chinese <br/>\nS - Simplified Chinese"
+    },
+    "tswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "lwa4jg7156k4n"
+      },
+      "description": "TSW ID",
+      "example": "P392310191",
+      "minLength": 10,
+      "maxLength": 10
+    },
+    "traderInd": {
+      "x-stoplight": {
+        "id": "rc4ydqdx172rd"
+      },
+      "enum": [
+        "P",
+        "C"
+      ],
+      "description": "Trader indicator:<br/>\nP - Person<br/>\nC - Company"
+    },
+    "companyTswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ckvg6n6crvlej"
+      },
+      "description": "Company TSW ID",
+      "maxLength": 11,
+      "minLength": 10,
+      "example": "39283042112"
+    }
+  }
+}

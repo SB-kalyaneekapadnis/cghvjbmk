@@ -1,0 +1,55 @@
+{
+  "title": "SubmitterUserProfile",
+  "x-stoplight": {
+    "id": "13u2628ycekld"
+  },
+  "type": "object",
+  "properties": {
+    "chiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "bgt6rd5levn1u"
+      }
+    },
+    "engName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "r3wpurjzgtf9t"
+      }
+    },
+    "engAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "wi930p6ln804s"
+      }
+    },
+    "chiAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "dwzqizvb6ohga"
+      }
+    },
+    "contactNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "fmcd2czusbntz"
+      },
+      "maxLength": 50
+    },
+    "faxNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "2cvdv0mhm5glu"
+      },
+      "maxLength": 50
+    },
+    "brn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "5goj7rzd60ol3"
+      },
+      "description": "Business Registration Number",
+      "maxLength": 17
+    }
+  }
+}

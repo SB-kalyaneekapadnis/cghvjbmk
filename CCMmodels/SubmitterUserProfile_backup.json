@@ -1,0 +1,80 @@
+{
+  "title": "SubmitterUserProfile",
+  "x-stoplight": {
+    "id": "4t7qjm9ihn1v5"
+  },
+  "type": "object",
+  "properties": {
+    "chiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "0hk71jaxe9i8e"
+      }
+    },
+    "engName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "snnwnm6ia4zrw"
+      }
+    },
+    "identityNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "dehusvmvjlop5"
+      }
+    },
+    "identityType": {
+      "x-stoplight": {
+        "id": "1vxln67szk259"
+      },
+      "enum": [
+        "HKID",
+        "PASSPORT",
+        "OTHER"
+      ]
+    },
+    "engAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "cgdsm6d4hx2kh"
+      }
+    },
+    "chiAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "6hwhtopewpriu"
+      }
+    },
+    "contactName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "zqu7wt8qkgqdq"
+      }
+    },
+    "contactNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "b3b5avs2gha33"
+      }
+    },
+    "contactNoType": {
+      "x-stoplight": {
+        "id": "ya7tlwp58yj53"
+      },
+      "enum": [
+        "FX",
+        "EM",
+        "TE"
+      ],
+      "description": "Contact number type:<br/>\nFX - Telefax<br/>\nEM - Electronic mail<br/>\nTE - Telephone"
+    },
+    "brn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "0pqtlkhegf3ti"
+      },
+      "description": "Business Registration Number",
+      "maxLength": 17
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "ConsignorInfo",
+  "x-stoplight": {
+    "id": "nbspia5jm0iry"
+  },
+  "type": "object",
+  "properties": {
+    "chiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ws3eavwd54tko"
+      },
+      "description": "Chinese Name",
+      "maxLength": 105
+    },
+    "engName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "rl0lxugulfsd4"
+      },
+      "description": "Englist Name",
+      "maxLength": 35
+    },
+    "chiAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "o2d4btkoboyq7"
+      },
+      "description": "Chinese Address"
+    },
+    "engAddress": {
+      "$ref": "./TswAddress.json",
+      "x-stoplight": {
+        "id": "2eadykt2qu22b"
+      },
+      "description": "Englist Address"
+    }
+  }
+}

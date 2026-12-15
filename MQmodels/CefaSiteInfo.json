@@ -1,0 +1,37 @@
+{
+  "title": "CefaSiteInfo",
+  "x-stoplight": {
+    "id": "m1oy28mz7jf9k"
+  },
+  "type": "object",
+  "required": [
+    "actionType",
+    "siteList"
+  ],
+  "properties": {
+    "actionType": {
+      "x-stoplight": {
+        "id": "3nq0jnmftsbgk"
+      },
+      "description": "Action Type:<br/>\nI - Insert<br/>\nU - Update<br/>\nD - Delete",
+      "enum": [
+        "I",
+        "U",
+        "D"
+      ]
+    },
+    "siteList": {
+      "type": "array",
+      "x-stoplight": {
+        "id": "rh7p6ei4p13as"
+      },
+      "description": "List of Cefa Site",
+      "items": {
+        "$ref": "./CefaSite.json",
+        "x-stoplight": {
+          "id": "p0wz4nyo3gvfg"
+        }
+      }
+    }
+  }
+}

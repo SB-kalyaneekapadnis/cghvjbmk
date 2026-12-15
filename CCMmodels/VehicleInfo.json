@@ -1,0 +1,75 @@
+{
+  "title": "VehicleInfo",
+  "x-stoplight": {
+    "id": "npxro9ts78zyz"
+  },
+  "type": "object",
+  "required": [
+    "vrn",
+    "closedRoadPermitNo",
+    "vehicleType",
+    "vehicleTypeOtherInfo",
+    "chiName",
+    "engName",
+    "chiAddress",
+    "engAddress"
+  ],
+  "properties": {
+    "vrn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "5ffewoli9gt07"
+      },
+      "description": "Vehicle Registration Number"
+    },
+    "closedRoadPermitNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ehtc2hr11l0kp"
+      },
+      "description": "Closed Road Permit Number"
+    },
+    "vehicleType": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "c0db3midq8eck"
+      },
+      "description": "Vehicle Type"
+    },
+    "vehicleTypeOtherInfo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "wx43mx220oa63"
+      },
+      "description": "Vehicle Type Other Information (applicable if Vehicle Type is Other)"
+    },
+    "chiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "8v4d1yc08acpf"
+      },
+      "description": "Chinese Name"
+    },
+    "engName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "60gxknlhr08e6"
+      },
+      "description": "Englist Name"
+    },
+    "chiAddress": {
+      "$ref": "#/components/schemas/TswAddress",
+      "x-stoplight": {
+        "id": "qicuxvmqage2w"
+      },
+      "description": "Chinese Address"
+    },
+    "engAddress": {
+      "$ref": "#/components/schemas/TswAddress",
+      "x-stoplight": {
+        "id": "r53xyca6ppya8"
+      },
+      "description": "Englist Address"
+    }
+  }
+}

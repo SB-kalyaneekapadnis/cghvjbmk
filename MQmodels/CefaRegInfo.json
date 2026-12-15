@@ -1,0 +1,59 @@
+{
+  "title": "CefaRegInfo",
+  "x-stoplight": {
+    "id": "69u33xncbh9c0"
+  },
+  "type": "object",
+  "required": [
+    "refNo",
+    "actionType",
+    "siteList"
+  ],
+  "properties": {
+    "refNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "mioxjomwdqgjr"
+      },
+      "maxLength": 10,
+      "description": "CEFA scheme reference number "
+    },
+    "actionType": {
+      "x-stoplight": {
+        "id": "66s54ve2gtc1g"
+      },
+      "description": "Action Type:<br/>\nI - Insert<br/>\nU - Update<br/>\nD - Delete",
+      "enum": [
+        "I",
+        "U",
+        "D"
+      ]
+    },
+    "siteList": {
+      "x-stoplight": {
+        "id": "uaac183kilvk4"
+      },
+      "description": "CEFA site information",
+      "type": "array",
+      "items": {
+        "$ref": "./CefaSiteInfo.json",
+        "x-stoplight": {
+          "id": "lpwmqbv20ccx0"
+        }
+      }
+    },
+    "vrnList": {
+      "x-stoplight": {
+        "id": "i3p3sgndn91w9"
+      },
+      "description": "List of registered vehicle registration numbers under CEFA scheme",
+      "type": "array",
+      "items": {
+        "$ref": "./VrnInfo.json",
+        "x-stoplight": {
+          "id": "3pxtuwn8plmxd"
+        }
+      }
+    }
+  }
+}

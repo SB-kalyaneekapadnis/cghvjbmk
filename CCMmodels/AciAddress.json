@@ -1,0 +1,61 @@
+{
+  "title": "AciAddress",
+  "x-stoplight": {
+    "id": "hnxcdxmn17gny"
+  },
+  "type": "object",
+  "required": [
+    "countryCode",
+    "line"
+  ],
+  "properties": {
+    "cityName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "icnh4x0lpcbdv"
+      },
+      "maxLength": 35,
+      "description": "City name"
+    },
+    "countryCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "p4ee8h4ot1f2g"
+      },
+      "maxLength": 2,
+      "description": "Country/Territory code\n"
+    },
+    "countrySubEntityId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ywbkt2poh8tre"
+      },
+      "maxLength": 9,
+      "description": "SubEntity ID"
+    },
+    "countrySubEntityName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "t2fzeow4hcm7f"
+      },
+      "description": "Country Sub-entity name",
+      "maxLength": 35
+    },
+    "line": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "675m9ty1b7vuk"
+      },
+      "description": "Address line",
+      "maxLength": 256
+    },
+    "postCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "85oti21k6s9c9"
+      },
+      "maxLength": 17,
+      "description": "Postcode identification"
+    }
+  }
+}

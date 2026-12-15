@@ -1,0 +1,65 @@
+{
+  "title": "UserSearchCriteria",
+  "x-stoplight": {
+    "id": "x353kh303pjyy"
+  },
+  "type": "object",
+  "required": [
+    "sort",
+    "pageable"
+  ],
+  "properties": {
+    "idNoList": {
+      "type": [
+        "array"
+      ],
+      "x-stoplight": {
+        "id": "2i0umgzazapyx"
+      },
+      "description": "List of identity number of the user (HKID) ",
+      "items": {
+        "x-stoplight": {
+          "id": "8fx9b4muxbzi2"
+        },
+        "type": "string",
+        "maxLength": 35
+      }
+    },
+    "brnList": {
+      "type": "array",
+      "x-stoplight": {
+        "id": "b5nsnm6f56oej"
+      },
+      "description": "List of Hong Kong Business Registration identity number",
+      "items": {
+        "x-stoplight": {
+          "id": "j44v6v9i39pjc"
+        },
+        "type": "string",
+        "maxLength": 35
+      }
+    },
+    "companyName": {
+      "x-stoplight": {
+        "id": "6hndjmcmy6zjs"
+      },
+      "description": "Company English name and company Chinese name",
+      "type": "string"
+    },
+    "sort": {
+      "$ref": "./Sort.json",
+      "x-stoplight": {
+        "id": "8trhg554srpri"
+      },
+      "description": "Sort criteria"
+    },
+    "pageable": {
+      "$ref": "./Pageable.json",
+      "x-stoplight": {
+        "id": "ujyxkvoo62rxh"
+      },
+      "description": "Pagination"
+    }
+  },
+  "description": ""
+}

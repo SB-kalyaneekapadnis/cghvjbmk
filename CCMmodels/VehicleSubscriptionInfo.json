@@ -1,0 +1,128 @@
+{
+  "title": "VehicleSubscriptionInfo",
+  "x-stoplight": {
+    "id": "kfbfokvid7q1c"
+  },
+  "type": "object",
+  "examples": [
+    {
+      "seqNo": 1,
+      "vrn": "MM0101",
+      "closedRoadPermitNo": "40239482012",
+      "vehicleType": "BT",
+      "ownerChiName": "陳大文",
+      "ownerEngName": "Chan Tai Man",
+      "addrLangInd": "C",
+      "chiAddress": {
+        "cityName": "香港",
+        "countryCode": "HK",
+        "line1": "尖沙咀彌敦道100號嘉華大廈12樓"
+      },
+      "version": 1
+    }
+  ],
+  "required": [
+    "seqNo",
+    "vrn",
+    "addrLangInd"
+  ],
+  "properties": {
+    "seqNo": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "phybm5hg5gncd"
+      },
+      "format": "int64",
+      "minimum": 0,
+      "description": "Vehicle ID sequence number"
+    },
+    "vrn": {
+      "type": "string",
+      "description": "Vehicle Registration Number",
+      "maxLength": 25,
+      "example": "MM0101",
+      "x-stoplight": {
+        "id": "bk5p3uqkcduzg"
+      }
+    },
+    "closedRoadPermitNo": {
+      "type": "string",
+      "description": "Closed Road Permit Number",
+      "maxLength": 11,
+      "x-stoplight": {
+        "id": "0odkxwu1bmwky"
+      }
+    },
+    "vehicleType": {
+      "description": "Vehicle type <br/>\n\nPossible value: <br/>\nBT – Box truck <br/>\nCT – Container truck <br/>\nTT – Tow truck <br/>\nOT – Others\n",
+      "x-stoplight": {
+        "id": "mi3wd5s39q3hm"
+      },
+      "enum": [
+        "BT",
+        "CT",
+        "TT",
+        "OT"
+      ]
+    },
+    "vehicleOtherType": {
+      "type": "string",
+      "description": "Vehicle Type Other Information (applicable if Vehicle Type is Other)",
+      "maxLength": 50,
+      "x-stoplight": {
+        "id": "lpw9tnya6m39g"
+      }
+    },
+    "ownerChiName": {
+      "type": "string",
+      "description": "Vehicle owner's Chinese name",
+      "example": "陳大文",
+      "maxLength": 70,
+      "x-stoplight": {
+        "id": "5grt2n4gr1azn"
+      }
+    },
+    "ownerEngName": {
+      "type": "string",
+      "description": "Vehicle owner's English name",
+      "example": "Chan Tai Man",
+      "maxLength": 70,
+      "x-stoplight": {
+        "id": "mdinxzt814itu"
+      }
+    },
+    "addrLangInd": {
+      "x-stoplight": {
+        "id": "yt7vnhkjb9sb4"
+      },
+      "enum": [
+        "C",
+        "E"
+      ],
+      "description": "Address language indicator:<br/>\nC - Chinese<br/>\nE - English\n"
+    },
+    "chiAddress": {
+      "$ref": "./TswAddress.json",
+      "description": "Chinese Address",
+      "x-stoplight": {
+        "id": "r7d9mw8ilfaq1"
+      }
+    },
+    "engAddress": {
+      "$ref": "./TswAddress.json",
+      "description": "Englist Address",
+      "x-stoplight": {
+        "id": "4ea8rq1unrnia"
+      }
+    },
+    "version": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "h773if0m9g6q5"
+      },
+      "format": "int64",
+      "minimum": 1,
+      "description": "Version number"
+    }
+  }
+}

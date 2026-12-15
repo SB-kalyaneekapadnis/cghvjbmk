@@ -1,0 +1,58 @@
+{
+  "title": "RoadAddress",
+  "x-stoplight": {
+    "id": "js22zccd24k88"
+  },
+  "type": "object",
+  "properties": {
+    "cityName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "2edcnybjp4yjo"
+      },
+      "description": "City name"
+    },
+    "countryCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "gqffn2ee6nyri"
+      },
+      "description": "Country/Territory code"
+    },
+    "countrySubEntityId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "p2ikzx703eer4"
+      },
+      "description": "SubEntity ID"
+    },
+    "countrySubEntityName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "4vcnzlrp8yngu"
+      },
+      "description": "Country Sub-entity name"
+    },
+    "line1": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "k1m1pxpx9vdw8"
+      },
+      "description": "Line 1 of the address<br>If specified, this field must not be blank or null."
+    },
+    "line2": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "6i9fmaxpm1d20"
+      },
+      "description": "Line 2 of the address"
+    },
+    "postalCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "e3f08ssf583fw"
+      },
+      "description": "Postal code identification"
+    }
+  }
+}

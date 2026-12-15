@@ -1,0 +1,52 @@
+{
+  "title": "TranshipmentInfo",
+  "x-stoplight": {
+    "id": "sm6ara8y0rx13"
+  },
+  "type": "object",
+  "properties": {
+    "transhipmentScheme": {
+      "x-stoplight": {
+        "id": "52jsh0phbw8me"
+      },
+      "description": "Transhipment Scheme (i.e. ITFS, ATCS)",
+      "enum": [
+        "ITFS",
+        "ATCS"
+      ]
+    },
+    "transhipmentMode": {
+      "x-stoplight": {
+        "id": "987h84ys494mq"
+      },
+      "description": "Transhipment Mode: <br/>\nLA - Land to Air (Southbound) <br/>\nAL - Air to Land (Northbound) <br/>\nLS - Land to Sea (Southbound) <br/>\nSL - Sea to Land (Northbound) <br/>",
+      "enum": [
+        "LA",
+        "AL",
+        "LS",
+        "SL"
+      ]
+    },
+    "airCargo": {
+      "$ref": "./AirCargo.json",
+      "x-stoplight": {
+        "id": "yhtv1nz0h472r"
+      },
+      "description": "Air Cargo"
+    },
+    "seaCargo": {
+      "$ref": "./SeaCargo.json",
+      "x-stoplight": {
+        "id": "avayxsy0ly7wy"
+      },
+      "description": "Sea Cargo"
+    },
+    "schemeRegNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "szszk48pgvukv"
+      },
+      "description": "IMTF Reference Number / ATCS Reference Number"
+    }
+  }
+}

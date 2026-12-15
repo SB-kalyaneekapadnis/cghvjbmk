@@ -1,0 +1,49 @@
+{
+  "title": "QueryMessage",
+  "x-stoplight": {
+    "id": "lzwyuiwbbkon8"
+  },
+  "type": "object",
+  "properties": {
+    "ccrn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "yuykwxn0lew08"
+      },
+      "example": "3001051147",
+      "maxLength": 35,
+      "description": "Customs Cargo Reference Number (CCRN)"
+    },
+    "tswID": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "i72betilxqgiv"
+      },
+      "maxLength": 35,
+      "description": "TSW ID",
+      "example": "P392310191"
+    },
+    "message": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ta4gdejmb17mc"
+      },
+      "description": "Message"
+    },
+    "queryID": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "3841lnfjl4d0w"
+      },
+      "description": "Query id"
+    },
+    "querySentDatetime": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "i7apzl70i8056"
+      },
+      "description": "Query Sent Datetime",
+      "format": "date-time"
+    }
+  }
+}

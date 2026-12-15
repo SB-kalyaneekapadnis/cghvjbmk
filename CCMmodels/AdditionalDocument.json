@@ -1,0 +1,85 @@
+{
+  "title": "AdditionalDocument",
+  "x-stoplight": {
+    "id": "ovzzlncsdn0zf"
+  },
+  "type": "object",
+  "required": [
+    "docItemNo"
+  ],
+  "properties": {
+    "docItemNo": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "omfpf80k6yi6n"
+      },
+      "description": "Item number of document",
+      "example": 1,
+      "maximum": 99
+    },
+    "refNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "9sphv9kle89rh"
+      },
+      "description": "Additional Document Reference Number<br/>\nLicence/notification/supporting documents number",
+      "example": "P39228401",
+      "maxLength": 70
+    },
+    "issuerCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "kqvvjfb6dblf0"
+      },
+      "description": "Additional Document issuer code",
+      "maxLength": 17
+    },
+    "typeCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ohuorhtm9mseq"
+      },
+      "description": "Additional Document type",
+      "maxLength": 3
+    },
+    "brandName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "rp79mqw89gmxm"
+      },
+      "description": "Brand Name",
+      "maxLength": 35
+    },
+    "partModelNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "6cz0p5oddupan"
+      },
+      "description": "Part/Model Number",
+      "maxLength": 25
+    },
+    "matchedInd": {
+      "x-stoplight": {
+        "id": "zj0xo3u94z7w6"
+      },
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "description": "Matched indicator of TSW1/TSW2 licence/permit<br/>\nY - Matched<br/>\nN - Not Matched"
+    },
+    "tswDocList": {
+      "x-stoplight": {
+        "id": "tpzo0rbh1uldn"
+      },
+      "description": "TSW Document List",
+      "type": "array",
+      "items": {
+        "$ref": "./TswDoc.json",
+        "x-stoplight": {
+          "id": "lt8ihje5cvq1e"
+        }
+      }
+    }
+  }
+}

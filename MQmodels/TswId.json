@@ -1,0 +1,32 @@
+{
+  "title": "TswId",
+  "x-stoplight": {
+    "id": "5t2h4m3h59euu"
+  },
+  "type": "object",
+  "required": [
+    "tswId"
+  ],
+  "properties": {
+    "tswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "4x7wyb74thabx"
+      },
+      "maxLength": 10,
+      "minLength": 10,
+      "description": "TSW ID",
+      "example": "P123892323"
+    },
+    "version": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "uv2bn0gzc9m11"
+      },
+      "format": "int64",
+      "minimum": 1,
+      "example": 1,
+      "description": "Version number"
+    }
+  }
+}

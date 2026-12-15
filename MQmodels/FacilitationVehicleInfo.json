@@ -1,0 +1,36 @@
+{
+  "title": "FacilitationVehicleInfo",
+  "x-stoplight": {
+    "id": "96rvzwqk5ntfc"
+  },
+  "type": "object",
+  "required": [
+    "vrn"
+  ],
+  "properties": {
+    "vrn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ug3oufmryz5n2"
+      },
+      "description": "Vehicle Registration Number",
+      "maxLength": 25
+    },
+    "gpsId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "e7wl59u6b4dpo"
+      },
+      "description": "GPS ID",
+      "maxLength": 35
+    },
+    "elockNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "jr3tcbm3cvke0"
+      },
+      "description": "E-Lock Number",
+      "maxLength": 35
+    }
+  }
+}

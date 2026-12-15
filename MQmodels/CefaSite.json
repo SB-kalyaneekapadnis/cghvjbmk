@@ -1,0 +1,48 @@
+{
+  "title": "CefaSite",
+  "x-stoplight": {
+    "id": "iiheg60pqbjd5"
+  },
+  "type": "object",
+  "required": [
+    "siteCode"
+  ],
+  "properties": {
+    "siteCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "6b4cgyx2luqum"
+      },
+      "description": "Site code",
+      "maxLength": 70
+    },
+    "siteName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "wyu3zditcdsi3"
+      },
+      "description": "Site name",
+      "maxLength": 450
+    },
+    "devanningInd": {
+      "x-stoplight": {
+        "id": "49871uchpdmuy"
+      },
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "description": "Devanning site indicator<br/>\nY - Yes<br/>\nN - No"
+    },
+    "examInd": {
+      "x-stoplight": {
+        "id": "k75grf0nqb5ew"
+      },
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "description": "Exam site indicator<br/>\nY - Yes <br/>\nN - No "
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "PersonalInfo",
+  "x-stoplight": {
+    "id": "a2n2pjg0e7ns6"
+  },
+  "type": "object",
+  "properties": {
+    "chiName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "0kt874larf39c"
+      },
+      "maxLength": 105,
+      "description": "Chinese Name"
+    },
+    "engName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "g6gy36w9jr9c3"
+      },
+      "maxLength": 35,
+      "description": "Englist Name"
+    },
+    "identityType": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "r1g3dgyohlx7k"
+      },
+      "description": "Identity Type"
+    },
+    "identityNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "dlir802ye732f"
+      },
+      "description": "Identity Number"
+    },
+    "contactNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "w9o2dbet8a0tf"
+      },
+      "description": "Contact Number"
+    },
+    "secondaryContactNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "t1yriscmwmfek"
+      }
+    },
+    "faxNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "smvnelcoy08je"
+      }
+    },
+    "mobileNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "zbmw7pyyaixjh"
+      }
+    },
+    "email": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "75bwqqxgtte8s"
+      },
+      "description": "Email"
+    }
+  }
+}

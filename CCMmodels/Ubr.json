@@ -1,0 +1,31 @@
+{
+  "title": "Ubr",
+  "x-stoplight": {
+    "id": "om3weh4xupzs7"
+  },
+  "type": "object",
+  "required": [
+    "ubr",
+    "version"
+  ],
+  "properties": {
+    "ubr": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "3l1u0udlfuzuw"
+      },
+      "maxLength": 35,
+      "description": "Unique Bundling Reference",
+      "example": "9100204461"
+    },
+    "version": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "asolxg597e1tu"
+      },
+      "format": "int64",
+      "minimum": 1,
+      "description": "Bundling version"
+    }
+  }
+}

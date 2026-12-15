@@ -1,0 +1,135 @@
+{
+  "title": "UserSearchCriteria",
+  "x-stoplight": {
+    "id": "zgz3epw4py07f"
+  },
+  "type": "object",
+  "required": [
+    "sort",
+    "pageable"
+  ],
+  "properties": {
+    "tswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "lnrp84jj0d8fv"
+      },
+      "minLength": 10,
+      "maxLength": 10,
+      "description": "TSW ID"
+    },
+    "companyTswId": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "l50rwc1yaljrq"
+      },
+      "minLength": 10,
+      "maxLength": 11,
+      "description": "Company TSW ID"
+    },
+    "accountType": {
+      "x-stoplight": {
+        "id": "e4mzgxyuxbyve"
+      },
+      "enum": [
+        "PERSON",
+        "EMPLOYEE",
+        "RP"
+      ],
+      "description": "The user type of this user.<br/>\n\nPossible value:<br/>\nPERSON <br/>\nEMPLOYEE <br/>\nRP <br/>"
+    },
+    "userName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "k6zij2497lzes"
+      },
+      "description": "User name",
+      "maxLength": 70
+    },
+    "address": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "6hod8dc8c6bk7"
+      },
+      "description": "Address",
+      "maxLength": 150
+    },
+    "idNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "edvupu9igulrz"
+      },
+      "description": "Identity number",
+      "maxLength": 35
+    },
+    "vrn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "ku0cz33ecp0gk"
+      },
+      "description": "HK Vehicle Registration number",
+      "maxLength": 25
+    },
+    "closedRoadPermitNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "wk37luuu6dcf7"
+      },
+      "maxLength": 11,
+      "description": "HK Closed Road Permit Number"
+    },
+    "companyName": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "pza1y5h1rjk1e"
+      },
+      "description": "Company Name",
+      "maxLength": 120
+    },
+    "companyType": {
+      "x-stoplight": {
+        "id": "8cc3e6tyyty6l"
+      },
+      "enum": [
+        "BR",
+        "CS",
+        "EI",
+        "NLC",
+        "OTHER"
+      ],
+      "description": "Company type<br/>\n\nBR - Hong Business Registration <br/>\nNLC - Non-local Company <br/>\nCS - Co-operative Society <br/>\nEI - Educational Institution <br/>\nOTHER - Other\n"
+    },
+    "companyIdNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "86ehxwenf2wzp"
+      },
+      "maxLength": 70,
+      "description": "The identity number of the organisation"
+    },
+    "agentInd": {
+      "x-stoplight": {
+        "id": "0lbuhlqbz7dc1"
+      },
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "description": "Agent indicator <br>\n\nY - Agent\nN - is not Agent"
+    },
+    "sort": {
+      "$ref": "./Sort.json",
+      "x-stoplight": {
+        "id": "spbdl2w91qge0"
+      },
+      "description": "Sort criteria"
+    },
+    "pageable": {
+      "$ref": "./Pageable.json",
+      "x-stoplight": {
+        "id": "ygt5ebgc5lnf8"
+      },
+      "description": "Pagination"
+    }
+  }
+}

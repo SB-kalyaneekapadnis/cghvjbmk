@@ -1,0 +1,41 @@
+{
+  "title": "ItfsRegInfo",
+  "x-stoplight": {
+    "id": "yx2gnxi8fh6k9"
+  },
+  "type": "object",
+  "required": [
+    "refNo",
+    "ctoCode",
+    "actionType"
+  ],
+  "properties": {
+    "refNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "fcz2jcrepynuc"
+      },
+      "description": "ITFS scheme reference number",
+      "maxLength": 10
+    },
+    "ctoCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "0k9j280fopehw"
+      },
+      "description": "CTO code",
+      "maxLength": 3
+    },
+    "actionType": {
+      "x-stoplight": {
+        "id": "hknut8svbenzk"
+      },
+      "description": "Action Type:<br/>\nI - Insert<br/>\nU - Update<br/>\nD - Delete",
+      "enum": [
+        "I",
+        "U",
+        "D"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "TransportEquipment",
+  "x-stoplight": {
+    "id": "66nlydjq2s30k"
+  },
+  "type": "object",
+  "properties": {
+    "sealNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "o4d5xb08hoyvs"
+      },
+      "maxLength": 35,
+      "description": "Seal Number"
+    },
+    "equipmentTypeCode": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "a2fcgm5shb854"
+      },
+      "description": "Equipment Size and Type (Container) Code",
+      "maxLength": 10
+    },
+    "containerNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "k2e89nw9gez5x"
+      },
+      "maxLength": 17,
+      "description": "Container Number"
+    }
+  }
+}

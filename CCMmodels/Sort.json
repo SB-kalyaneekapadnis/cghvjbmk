@@ -1,0 +1,30 @@
+{
+  "title": "Sort",
+  "x-stoplight": {
+    "id": "bbh7vlnp9gkia"
+  },
+  "type": "object",
+  "required": [
+    "field",
+    "order"
+  ],
+  "properties": {
+    "field": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "s3839s3pitw6c"
+      },
+      "description": "Sort by"
+    },
+    "order": {
+      "x-stoplight": {
+        "id": "omthkryi0mhms"
+      },
+      "enum": [
+        "A",
+        "D"
+      ],
+      "description": "Sorting order<br/>\n\nA - ascending <br/>\nD - descending"
+    }
+  }
+}

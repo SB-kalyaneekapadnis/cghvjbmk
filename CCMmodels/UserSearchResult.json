@@ -1,0 +1,27 @@
+{
+  "title": "UserSearchResult",
+  "x-stoplight": {
+    "id": "r8mpky9q8zw4l"
+  },
+  "type": "object",
+  "properties": {
+    "user": {
+      "$ref": "../MQmodels/TswAccountUser.json",
+      "x-stoplight": {
+        "id": "7d5ikfmvh9bw5"
+      }
+    },
+    "company": {
+      "$ref": "./CompanyInfo.json",
+      "x-stoplight": {
+        "id": "2hlvkfq7cq55u"
+      }
+    },
+    "subscription": {
+      "$ref": "./BundlingSubscriptionInfo.json",
+      "x-stoplight": {
+        "id": "rk4qzu8ez2v76"
+      }
+    }
+  }
+}

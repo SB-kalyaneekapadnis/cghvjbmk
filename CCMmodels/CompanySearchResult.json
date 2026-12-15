@@ -1,0 +1,40 @@
+{
+  "title": "CompanySearchResult",
+  "x-stoplight": {
+    "id": "poz1p43av5kjl"
+  },
+  "type": "object",
+  "required": [
+    "sort",
+    "pageable"
+  ],
+  "properties": {
+    "resultList": {
+      "x-stoplight": {
+        "id": "avkvj1c86n1nn"
+      },
+      "type": "array",
+      "description": "Return distinct company profile",
+      "items": {
+        "$ref": "./CompanyInfoWithHKID.json",
+        "x-stoplight": {
+          "id": "dsgm7slosif9b"
+        }
+      }
+    },
+    "sort": {
+      "$ref": "./Sort.json",
+      "x-stoplight": {
+        "id": "dq2p6778h59g9"
+      },
+      "description": "Sort criteria"
+    },
+    "pageable": {
+      "$ref": "./Pageable.json",
+      "x-stoplight": {
+        "id": "7n9shme5p1n7s"
+      },
+      "description": "Pagination"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "ConsigneeInfo",
+  "x-stoplight": {
+    "id": "qj5h40nlvvm0a"
+  },
+  "type": "object",
+  "required": [
+    "name",
+    "nameLangInd",
+    "address",
+    "addrLangInd"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Consignee Name",
+      "x-stoplight": {
+        "id": "2c7gx5z6o50hn"
+      }
+    },
+    "nameLangInd": {
+      "x-stoplight": {
+        "id": "vdmyhiens7fd1"
+      },
+      "enum": [
+        "E",
+        "T",
+        "S"
+      ],
+      "description": "Name language indicator:<br/>\nE - English<br/>\nT - Traditional Chinese <br/>\nS - Simplified Chinese"
+    },
+    "address": {
+      "$ref": "./AciAddress.json",
+      "description": "Address",
+      "x-stoplight": {
+        "id": "xdt4ixmk76qr7"
+      }
+    },
+    "addrLangInd": {
+      "x-stoplight": {
+        "id": "zirfwnt5s9siu"
+      },
+      "enum": [
+        "E",
+        "T",
+        "S"
+      ],
+      "description": "Address language indicator:<br/>\nE - English<br/>\nT - Traditional Chinese <br/>\nS - Simplified Chinese"
+    },
+    "brn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "p2d47sk488kzc"
+      },
+      "maxLength": 35,
+      "description": "Business Registration Number (applicable to Phase 3B and after)"
+    }
+  }
+}

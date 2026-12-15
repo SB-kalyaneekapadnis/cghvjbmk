@@ -1,0 +1,106 @@
+{
+  "title": "CommoditySearchResult",
+  "x-stoplight": {
+    "id": "o1c1lfbofqlk5"
+  },
+  "type": "object",
+  "examples": [
+    {
+      "ccrn": "1334421232",
+      "actualControlPoint": "LMC",
+      "matchedInd": "Y"
+    }
+  ],
+  "required": [
+    "matchedInd"
+  ],
+  "properties": {
+    "ccrn": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "2asbsa83p2j9y"
+      },
+      "description": "Customs Cargo Reference Number<br>\nMandatory if transport mode is ROAD",
+      "maxLength": 35
+    },
+    "goodsItemNo": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "naai6sjhwyrty"
+      },
+      "description": "Goods item sequence number<br/>\nMandatory if transport mode is ROAD"
+    },
+    "actualControlPoint": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "r0yeckqx34siw"
+      },
+      "description": "Actual Control Point Location<br>\nMandatory if transport mode is ROAD",
+      "maxLength": 11
+    },
+    "matchedInd": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "n372rcu6u6e44"
+      },
+      "description": "Matched Indicator<br>\nY - Keyword Matched<br>\nN - Keyword not matched"
+    },
+    "ceRefNo": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "7l9pohu5eki5i"
+      },
+      "maxLength": 12,
+      "description": "C&E Reference Number\r\nMandatory if transport mode is AIR"
+    },
+    "umr": {
+      "type": "string",
+      "x-stoplight": {
+        "id": "8i37p4iok9jk8"
+      },
+      "description": "Unique Manifest Reference\r\nMandatory if transport mode is OCEAN, RIVER, FERRY and RAIL",
+      "maxLength": 14
+    },
+    "specialStatement": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "y3k3a1odo8d0f"
+      },
+      "maximum": 1,
+      "description": "Special Statement\r\nMandatory if transport mode is OCEAN, RIVER, FERRY and RAIL"
+    },
+    "version": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "1jlnj3vpjqbdi"
+      },
+      "format": "int64",
+      "description": "Version Number\r\nMandatory if transport mode is OCEAN, RIVER, FERRY and RAIL",
+      "minimum": 1
+    },
+    "masterItemNo": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "oan2aiaq75jgr"
+      },
+      "maximum": 9999,
+      "description": "Master Item No\r\nMandatory if transport mode is OCEAN, RIVER, FERRY and RAIL"
+    },
+    "consignmentItemNo": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "nm6aje9dmsidk"
+      },
+      "maximum": 99999,
+      "description": "Consignment Item No\r\nMandatory if transport mode is OCEAN, RIVER, FERRY and RAIL"
+    },
+    "cargoItemNo": {
+      "type": "integer",
+      "x-stoplight": {
+        "id": "oemut0pbb3xk0"
+      },
+      "maximum": 9999,
+      "description": "Cargo Item No\r\nMandatory if transport mode is OCEAN, RIVER, FERRY and RAIL"
+    }
+  }
+}
